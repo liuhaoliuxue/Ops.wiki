@@ -1,5 +1,3 @@
-<font size =5>
-
 [TOC]
 
 </font>
