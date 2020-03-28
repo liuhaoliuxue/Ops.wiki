@@ -1,7 +1,3 @@
-[TOC]
-
-</font>
-
 # 一、iftop是什么
 <font size=5>
 iftop是类似于top的实时流量监控工具。
