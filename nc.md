@@ -36,7 +36,5 @@ nc -lv localhost 20000
 nc -v localhost 20000
 ```
 
-![image](AF5E5A7829314BF4A72707E4D9780C0F)
-![image](50BAB8BFDC744D60AB4544B4C75F075C)
 
 </font>
